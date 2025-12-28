@@ -34,9 +34,9 @@ class App extends StatelessComponent {
             builder: (context, state) => const Home(petType: .cat),
           ),
           Route(
-            path: '/breeds/:breed',
+            path: '/breeds',
             title: 'Find by Breed',
-            builder: (context, state) => Home(breed: state.params['breed']),
+            builder: (context, state) => Home(breed: Uri.parse(state.location).queryParameters['breed']),
           ),
           Route(path: '/about', title: 'About', builder: (context, state) => const AboutPage()),
         ],

@@ -1,5 +1,5 @@
 import 'package:jaspr/client.dart';
-import 'manual_client_options.dart';
+import 'main.client.options.dart';
 
 import 'app.dart';
 

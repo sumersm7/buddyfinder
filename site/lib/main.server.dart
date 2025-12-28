@@ -11,7 +11,7 @@ import 'package:jaspr/dom.dart'; // Added for css, link, etc.
 import 'app.dart';
 
 // This file is generated automatically by Jaspr, do not remove or edit.
-import 'manual_server_options.dart';
+import 'main.server.options.dart';
 
 void main() {
   // Initializes the server environment with the generated default options.

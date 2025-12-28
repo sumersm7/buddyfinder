@@ -38,7 +38,7 @@ class FiltersAndSorting extends StatelessComponent {
             select(
               classes: 'custom-select',
               onChange: (event) {
-                window.location.href = '/breeds/${slugify(event.first)}';
+                window.location.href = '/breeds?breed=${slugify(event.first)}';
               },
               [
                 option([Component.text('Breed')]),
